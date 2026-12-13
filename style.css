@@ -216,3 +216,11 @@ header .wrap, .topbar .wrap, footer .wrap { max-width: 1180px; }
   .stage { max-width: 360px; }
   .arch { outline-offset: 8px; }
 }
+
+/* footer logo sits on white so the violet reads on plum */
+footer .foot-logo { display: inline-block; margin: 0 0 1rem; padding: .6rem; background: #fff; border-radius: 16px; line-height: 0; }
+footer h2 { margin-top: 0; }
+/* text links on inner pages: tall enough to tap */
+main > section:not([class]) p > a:not(.btn) { display: inline-block; padding-block: .75rem; }
+footer .foot-logo { padding: 1rem; }
+footer .foot-logo img { width: 180px; height: auto; }
