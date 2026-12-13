@@ -1,13 +1,13 @@
 :root {
   --violet: #4f2a93; --plum: #24123f; --mid: #8a4db0; --lilac: #c4a3da;
   --mist: #f4eff9; --ink: #1c1626; --wa: #4f2a93;
-  --display: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --display: Inter, "Segoe UI", sans-serif;
 }
 * { box-sizing: border-box; }
-body { margin: 0; font: 1.0625rem/1.65 Figtree, "Segoe UI", sans-serif; color: var(--ink); background: #fff; }
+body { margin: 0; font: 1.0625rem/1.65 Inter, "Segoe UI", sans-serif; color: var(--ink); background: #fff; }
 h1, h2, h3, caption, summary, .brand { font-family: var(--display); line-height: 1.15; }
-h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin: 0 0 1rem; letter-spacing: -.02em; text-wrap: balance; }
-h2 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); color: var(--violet); margin: 0 0 1rem; }
+h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); margin: 0 0 1rem; letter-spacing: -.02em; text-wrap: balance; }
+h2 { font-size: clamp(1.55rem, 2.8vw, 2.1rem); color: var(--violet); margin: 0 0 1rem; }
 h3 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
 p { max-width: 65ch; }
 a { color: var(--violet); text-underline-offset: 3px; }
@@ -20,7 +20,7 @@ main > section:not([class]) + section { border-top: 1px solid #e6dbf0; }
 
 header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: .6rem; }
 .brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.25rem; text-decoration: none; }
-nav { display: flex; gap: 1.1rem; overflow-x: auto; max-width: 100%; font-size: .97rem; }
+nav { display: flex; gap: 1.1rem; overflow-x: auto; max-width: 100%; font-size: 1rem; }
 nav a { color: var(--ink); text-decoration: none; white-space: nowrap; padding: .5rem 0; border-bottom: 2px solid transparent; }
 nav a:hover, nav a[aria-current] { border-color: var(--mid); }
 
@@ -29,7 +29,7 @@ nav a:hover, nav a[aria-current] { border-color: var(--mid); }
 .lede { font-size: 1.25rem; color: #e9def3; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
 .btn { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 0 1.4rem;
-  border: 2px solid currentColor; border-radius: 999px; font: 600 1rem Figtree, "Segoe UI", sans-serif; text-decoration: none; cursor: pointer; }
+  border: 2px solid currentColor; border-radius: 999px; font: 600 1rem Inter, "Segoe UI", sans-serif; text-decoration: none; cursor: pointer; }
 .btn.wa { background: var(--wa); border-color: var(--wa); color: #fff; }
 .btn.call { color: var(--violet); }
 .hero .btn.call { color: #fff; }
@@ -60,7 +60,7 @@ input, select { min-height: 48px; padding: 0 .75rem; font: inherit; border: 1px 
 input[aria-invalid="true"] { border-color: #a4161a; border-width: 2px; }
 .error { color: #a4161a; margin: 0; }
 form .btn { margin-top: 1rem; }
-.note { font-size: .9rem; margin-bottom: 0; }
+.note { font-size: .95rem; margin-bottom: 0; }
 
 footer { background: var(--plum); color: #e9def3; padding-block: 3rem 2rem; font-size: .95rem; }
 footer .wrap { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 2rem; }
@@ -78,7 +78,7 @@ footer a { color: #fff; display: inline-block; margin-right: 1.2rem; }
 }
 
 /* top bar and header */
-.topbar { background: var(--violet); color: #fff; font-size: .9rem; }
+.topbar { background: var(--violet); color: #fff; font-size: .95rem; }
 .topbar .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; }
 .topbar p { margin: .45rem 0; }
 .topbar a { color: #fff; margin-right: 1.1rem; }
@@ -87,7 +87,7 @@ header .wrap, .topbar .wrap, footer .wrap { max-width: 1180px; }
 
 /* home */
 .center { text-align: center; }
-.script { font: 1.9rem/1.3 Parisienne, cursive; color: var(--mid); margin: 0 0 .5rem; }
+.script { font: 600 1.2rem/1.4 var(--display); color: var(--violet); margin: 0 0 .75rem; text-wrap: balance; }
 .h-hero { background: radial-gradient(circle at 85% 30%, #e4d5f1, var(--mist) 60%); padding-block: clamp(2.5rem, 6vw, 4.5rem) 6rem; }
 .h-hero .wrap, .h-about .wrap, .h-why .wrap, .h-faq .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .h-hero h1 { color: var(--plum); }
@@ -177,7 +177,7 @@ header .wrap, .topbar .wrap, footer .wrap { max-width: 1180px; }
 .card.lead { flex-direction: row; }
 .card.lead > .photo { width: 52%; height: auto; min-height: 100%; }
 .card.lead > div { flex: 1; }
-.ai-note { grid-column: 1 / -1; border-top: 1px solid #ffffff33; padding-top: 1rem; max-width: none; font-size: .85rem; }
+.ai-note { grid-column: 1 / -1; border-top: 1px solid #ffffff33; padding-top: 1rem; max-width: none; font-size: .95rem; }
 @media (max-width: 760px) {
   .card.lead { flex-direction: column; }
   .card.lead > .photo { width: 100%; height: 220px; min-height: 0; }
