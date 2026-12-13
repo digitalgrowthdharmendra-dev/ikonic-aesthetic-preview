@@ -202,3 +202,18 @@ header .wrap, .topbar .wrap, footer .wrap { max-width: 1180px; }
   header nav { flex-wrap: wrap; row-gap: 0; overflow: visible; }
   header nav a { padding-block: .6rem; }
 }
+
+/* phone layout */
+.menu, .menu[hidden] { display: none; }
+@media (max-width: 760px) {
+  .topbar { display: none; }
+  .menu:not([hidden]) { display: block; min-height: 44px; padding: 0 1.1rem; border: 2px solid var(--violet); border-radius: 999px; background: #fff; color: var(--violet); font: 600 1rem Inter, "Segoe UI", sans-serif; }
+  .collapsible nav { display: none; }
+  .collapsible.open nav { display: flex; flex-direction: column; gap: 0; width: 100%; }
+  .collapsible.open nav a { padding-block: .7rem; border-bottom: 1px solid #e6dbf0; }
+  .collapsible.open nav a[aria-current] { color: var(--violet); font-weight: 700; }
+  .h-hero { padding-block: 1.75rem 5rem; }
+  .actions .btn { flex: 1 1 100%; }
+  .stage { max-width: 360px; }
+  .arch { outline-offset: 8px; }
+}

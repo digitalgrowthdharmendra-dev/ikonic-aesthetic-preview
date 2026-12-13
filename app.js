@@ -8,6 +8,17 @@ function enquiry(name, concern, time) {
 if (typeof module !== "undefined") module.exports = { enquiry };
 
 if (typeof document !== "undefined") {
+  const menu = document.querySelector(".menu");
+  if (menu) {
+    menu.hidden = false;
+    menu.parentElement.classList.add("collapsible");
+    menu.addEventListener("click", () => {
+      const open = menu.parentElement.classList.toggle("open");
+      menu.setAttribute("aria-expanded", String(open));
+      menu.textContent = open ? "Close" : "Menu";
+    });
+  }
+
   const pause = document.querySelector(".pause");
   if (pause) {
     pause.hidden = false;
