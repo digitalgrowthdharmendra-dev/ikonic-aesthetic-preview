@@ -177,7 +177,6 @@ header .wrap, .topbar .wrap, footer .wrap { max-width: 1180px; }
 .card.lead { flex-direction: row; }
 .card.lead > .photo { width: 52%; height: auto; min-height: 100%; }
 .card.lead > div { flex: 1; }
-.ai-note { grid-column: 1 / -1; border-top: 1px solid #ffffff33; padding-top: 1rem; max-width: none; font-size: .95rem; }
 @media (max-width: 760px) {
   .card.lead { flex-direction: column; }
   .card.lead > .photo { width: 100%; height: 220px; min-height: 0; }
