@@ -8,7 +8,22 @@ function enquiry(name, concern, time) {
 if (typeof module !== "undefined") module.exports = { enquiry };
 
 if (typeof document !== "undefined") {
+  const pause = document.querySelector(".pause");
+  if (pause) {
+    pause.hidden = false;
+    pause.addEventListener("click", () => {
+      const paused = pause.parentElement.classList.toggle("paused");
+      pause.setAttribute("aria-pressed", String(paused));
+      pause.textContent = paused ? "Play" : "Pause";
+    });
+  }
+
   const form = document.querySelector("#enquiry");
+  form?.elements.name.addEventListener("input", (event) => {
+    if (!event.target.value.trim()) return;
+    event.target.removeAttribute("aria-invalid");
+    form.querySelector(".error").hidden = true;
+  });
   form?.addEventListener("submit", (event) => {
     event.preventDefault();
     const { name, text, time } = form.elements;
